@@ -1,6 +1,4 @@
-\# 🌦️ Weather Forecast \& Alert Application
-
-
+ 🌦️ Weather Forecast \& Alert Application
 
 An industry-oriented Weather Forecast \& Alert System built using Python, Streamlit, Open Weather API, Pandas, and Plotly.
 
@@ -10,11 +8,11 @@ The application fetches live weather forecast data, analyzes weather conditions,
 
 
 
-\---
+---
 
 
 
-\# 📌 Project Overview
+📌 Project Overview
 
 
 
@@ -24,35 +22,35 @@ This project helps users monitor weather conditions for different cities using r
 
 The system performs:
 
-\- live weather fetching
+- live weather fetching
 
-\- forecast analysis
+- forecast analysis
 
-\- alert generation
+- alert generation
 
-\- data visualization
+- data visualization
 
-\- CSV report generation
-
-
-
-\---
+- CSV report generation
 
 
 
-\# 🎯 Problem Statement
+---
+
+
+
+ 🎯 Problem Statement
 
 
 
 People and businesses need weather information to:
 
-\- plan travel
+- plan travel
 
-\- monitor climate conditions
+- monitor climate conditions
 
-\- avoid severe weather
+- avoid severe weather
 
-\- manage logistics and outdoor activities
+- manage logistics and outdoor activities
 
 
 
@@ -60,11 +58,11 @@ This system automates weather monitoring and alert generation using API-based we
 
 
 
-\---
+---
 
 
 
-\# 🚀 Features
+🚀 Features
 
 
 
@@ -88,11 +86,11 @@ This system automates weather monitoring and alert generation using API-based we
 
 
 
-\---
+---
 
 
 
-\# 🛠️ Tech Stack
+🛠️ Tech Stack
 
 
 
@@ -116,19 +114,17 @@ This system automates weather monitoring and alert generation using API-based we
 
 
 
-\---
+---
 
 
 
-\# 📂 Folder Structure
+📂 Folder Structure
 
 
 
 ```text
 
 Weather-Forecast-Alert-Application/
-
-│
 
 ├── data/
 
@@ -158,15 +154,15 @@ Weather-Forecast-Alert-Application/
 
 
 
-\---
+---
 
 
 
-\# 🔐 API Setup
+🔐 API Setup
 
 
 
-\## Step 1 — Create Open Weather Account
+Step 1 — Create Open Weather Account
 
 
 
@@ -182,11 +178,11 @@ Generate your API key.
 
 
 
-\---
+---
 
 
 
-\## Step 2 — Create `.env`
+ Step 2 — Create `.env`
 
 
 
@@ -214,19 +210,19 @@ API\_KEY=your\_api\_key\_here
 
 
 
-\---
+---
 
 
 
-\# ⚠️ IMPORTANT
+ ⚠️ IMPORTANT
 
 
 
 Never upload:
 
-\- `.env`
+- `.env`
 
-\- real API keys
+- real API keys
 
 
 
@@ -234,15 +230,15 @@ Use `.gitignore` properly.
 
 
 
-\---
+---
 
 
 
-\# 📦 Installation
+ 📦 Installation
 
 
 
-\## Clone Repository
+ Clone Repository
 
 
 
@@ -254,7 +250,7 @@ git clone https://github.com/your-username/weather-forecast-alert-application.gi
 
 
 
-\## Move into Project Folder
+Move into Project Folder
 
 
 
@@ -266,7 +262,7 @@ cd Weather-Forecast-Alert-Application
 
 
 
-\## Install Dependencies
+ Install Dependencies
 
 
 
@@ -278,15 +274,15 @@ pip install -r requirements.txt
 
 
 
-\---
+---
 
 
 
-\# ▶️ Run Application
+ ▶️ Run Application
 
 
 
-\## Run Streamlit Dashboard
+ Run Streamlit Dashboard
 
 
 
@@ -298,35 +294,35 @@ python -m streamlit run app.py
 
 
 
-\---
+---
 
 
 
-\# 📊 Dashboard Features
+ 📊 Dashboard Features
 
 
 
 The dashboard includes:
 
-\- weather KPIs
+ weather KPIs
 
-\- temperature trends
+ temperature trends
 
-\- humidity trends
+ humidity trends
 
-\- alert notifications
+ alert notifications
 
-\- weather condition analysis
+ weather condition analysis
 
-\- downloadable reports
-
-
-
-\---
+ downloadable reports
 
 
 
-\# 📈 Sample Output
+---
+
+
+
+ 📈 Sample Output
 
 
 
@@ -340,147 +336,123 @@ The dashboard includes:
 
 
 
-\---
+---
 
 
 
-\# 📸 Screenshots
+ 📸 Screenshots
 
 
 
-\## Dashboard
+<img width="1920" height="849" alt="dashboard" src="https://github.com/user-attachments/assets/f0de5a81-5380-404e-83fe-ccf1c970e806" />
 
+---
 
-
-!\[Dashboard](images/dashboard.png)
-
-
-
-\## Temperature Chart
-
-
-
-!\[Temperature Chart](images/temp\_chart.png)
-
-
-
-\## Weather Alerts
-
-
-
-!\[Alerts](images/alerts.png)
-
-
-
-\---
-
-
-
-\# ⚠️ Weather Alerts
+ ⚠️ Weather Alerts
 
 
 
 The system generates alerts for:
 
-\- high temperature
+high temperature
 
-\- rain conditions
+rain conditions
 
-\- high humidity
+high humidity
 
-\- severe weather patterns
-
-
-
-\---
+severe weather patterns
 
 
 
-\# 🧠 Learning Outcomes
+---
+
+
+
+ 🧠 Learning Outcomes
 
 
 
 Through this project, I learned:
 
-\- API integration
+ API integration
 
-\- JSON parsing
+ JSON parsing
 
-\- data analysis using Pandas
+ data analysis using Pandas
 
-\- dashboard development
+ dashboard development
 
-\- interactive visualization
+ interactive visualization
 
-\- alert logic implementation
+ alert logic implementation
 
-\- GitHub project management
-
-
-
-\---
+ GitHub project management
 
 
 
-\# 🚀 Industry Relevance
+---
+
+
+
+ 🚀 Industry Relevance
 
 
 
 This project demonstrates:
 
-\- real-time API integration
+ real-time API integration
 
-\- automation workflows
+ automation workflows
 
-\- data analytics
+ data analytics
 
-\- dashboard development
+ dashboard development
 
-\- visualization skills
+ visualization skills
 
 
 
 Applicable domains:
 
-\- weather analytics
+ weather analytics
 
-\- travel
+ travel
 
-\- logistics
+ logistics
 
-\- environmental monitoring
+ environmental monitoring
 
-\- smart city systems
-
-
-
-\---
+ smart city systems
 
 
 
-\# 🔥 Future Enhancements
+---
 
 
 
-\- AQI integration
-
-\- weather maps
-
-\- email alerts
-
-\- SMS notifications
-
-\- multi-city comparison
-
-\- ML-based prediction
+ 🔥 Future Enhancements
 
 
 
-\---
+ AQI integration
+
+ weather maps
+
+ email alerts
+
+SMS notifications
+
+multi-city comparison
+
+ ML-based prediction
 
 
 
-\# 👨‍💻 Author
+---
+
+
+
+👨‍💻 Author
 
 
 
@@ -488,11 +460,11 @@ Dinesh Ponnam
 
 
 
-\---
+----
 
 
 
-\# ⭐ GitHub
+⭐ GitHub
 
 
 
