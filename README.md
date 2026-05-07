@@ -1,472 +1,226 @@
- 🌦️ Weather Forecast \& Alert Application
+# 🌦️ Weather Forecast & Alert Application
 
-An industry-oriented Weather Forecast \& Alert System built using Python, Streamlit, Open Weather API, Pandas, and Plotly.
+An interactive Weather Forecast & Alert Dashboard built using Python, Streamlit, OpenWeather API, Pandas, and Plotly.
 
-
-
-The application fetches live weather forecast data, analyzes weather conditions, generates alerts, and visualizes trends through an interactive dashboard.
-
-
+This application fetches real-time weather forecast data, analyzes weather conditions, generates alerts, and visualizes weather trends through an industry-style dashboard.
 
 ---
 
+# 🚀 Features
 
-
-📌 Project Overview
-
-
-
-This project helps users monitor weather conditions for different cities using real-time weather APIs.
-
-
-
-The system performs:
-
-- live weather fetching
-
-- forecast analysis
-
-- alert generation
-
-- data visualization
-
-- CSV report generation
-
-
+- Real-time weather forecast  
+- API integration using OpenWeather API  
+- Temperature trend analysis  
+- Humidity trend analysis  
+- Weather alerts system  
+- Interactive Streamlit dashboard  
+- Downloadable CSV reports  
+- Interactive visualizations using Plotly  
+- Professional UI design  
 
 ---
 
+# 🎯 Project Objective
 
+The goal of this project is to build a weather monitoring system capable of:
 
- 🎯 Problem Statement
-
-
-
-People and businesses need weather information to:
-
-- plan travel
-
-- monitor climate conditions
-
-- avoid severe weather
-
-- manage logistics and outdoor activities
-
-
-
-This system automates weather monitoring and alert generation using API-based weather forecasting.
-
-
+- Fetching live weather data
+- Analyzing forecast conditions
+- Generating weather alerts
+- Visualizing trends interactively
+- Improving weather-based decision-making
 
 ---
 
-
-
-🚀 Features
-
-
-
-✅ Real-time weather forecast  
-
-✅ API integration using Open Weather API  
-
-✅ Temperature analysis  
-
-✅ Humidity analysis  
-
-✅ Weather alert generation  
-
-✅ Interactive Streamlit dashboard  
-
-✅ Downloadable CSV reports  
-
-✅ Interactive charts using Plotly  
-
-✅ Professional dashboard UI  
-
-
-
----
-
-
-
-🛠️ Tech Stack
-
-
+# 🛠️ Tech Stack
 
 | Technology | Purpose |
-
 |---|---|
-
 | Python | Core programming |
-
-| Streamlit | Dashboard development |
-
+| Streamlit | Dashboard UI |
 | Pandas | Data analysis |
-
-| Plotly | Interactive visualization |
-
-| Requests | API handling |
-
-| dotenv | API key security |
-
-| Open Weather API | Weather data source |
-
-
+| Plotly | Interactive charts |
+| Requests | API calls |
+| dotenv | API key management |
+| OpenWeather API | Weather data source |
 
 ---
 
+# 🔐 API Setup
 
-
-📂 Folder Structure
-
-
-
-```text
-
-Weather-Forecast-Alert-Application/
-
-├── data/
-
-├── images/
-
-├── outputs/
-
-├── reports/
-
-├── src/
-
-│
-
-├── .env.example
-
-├── .gitignore
-
-├── README.md
-
-├── requirements.txt
-
-├── app.py
-
-└── main.py
-
-```
-
-
-
----
-
-
-
-🔐 API Setup
-
-
-
-Step 1 — Create Open Weather Account
-
-
+## Step 1 — Create OpenWeather Account
 
 Visit:
 
-
-
 https://openweathermap.org/
-
-
 
 Generate your API key.
 
-
-
 ---
 
+## Step 2 — Create `.env`
 
+Create a file named:
 
- Step 2 — Create `.env`
-
-
-
-Create file:
-
-
-
-```text
-
+```env
 .env
-
 ```
-
-
 
 Add:
 
-
-
 ```env
-
-API\_KEY=your\_api\_key\_here
-
+API_KEY=your_api_key_here
 ```
-
-
 
 ---
 
-
-
- ⚠️ IMPORTANT
-
-
+# ⚠️ IMPORTANT
 
 Never upload:
 
 - `.env`
-
-- real API keys
-
-
+- Real API keys
 
 Use `.gitignore` properly.
 
-
-
 ---
 
+# 📦 Installation
 
-
- 📦 Installation
-
-
-
- Clone Repository
-
-
+## Clone Repository
 
 ```bash
-
 git clone https://github.com/your-username/weather-forecast-alert-application.git
-
 ```
 
-
-
-Move into Project Folder
-
-
+## Move into Project Folder
 
 ```bash
-
 cd Weather-Forecast-Alert-Application
-
 ```
 
-
-
- Install Dependencies
-
-
+## Install Dependencies
 
 ```bash
-
 pip install -r requirements.txt
-
 ```
-
-
 
 ---
 
-
-
- ▶️ Run Application
-
-
-
- Run Streamlit Dashboard
-
-
+# ▶️ Run Application
 
 ```bash
-
 python -m streamlit run app.py
-
 ```
 
+---
 
+# 📊 Dashboard Features
+
+The dashboard provides:
+
+- Temperature forecasts
+- Humidity forecasts
+- Weather condition analysis
+- Weather alerts
+- Interactive trend charts
+- Downloadable reports
 
 ---
 
-
-
- 📊 Dashboard Features
-
-
-
-The dashboard includes:
-
- weather KPIs
-
- temperature trends
-
- humidity trends
-
- alert notifications
-
- weather condition analysis
-
- downloadable reports
-
-
-
----
-
-
-
- 📈 Sample Output
-
-
+# 📈 Sample Output
 
 | Date | Temperature | Humidity | Weather |
-
 |---|---|---|---|
-
 | 2026-05-06 | 30.6°C | 75% | Clouds |
-
 | 2026-05-07 | 28.4°C | 77% | Clear |
 
+---
+
+# 📸 Screenshots
+
+## Dashboard
+
+![Dashboard](images/dashboard.png)
+
+---
+
+## Temperature Forecast Trend
+
+<img width="1000" height="500" alt="temperature_trend" src="https://github.com/user-attachments/assets/956372bb-628c-4aad-b87e-479b16237e40" />
+
 
 
 ---
 
+## Humidity Forecast Trend
 
+<img width="1000" height="500" alt="humidity_trend" src="https://github.com/user-attachments/assets/154facc7-9cbd-4aaa-94b9-0a4e3ee20a16" />
 
- 📸 Screenshots
-
-
-
-<img width="1920" height="849" alt="dashboard" src="https://github.com/user-attachments/assets/f0de5a81-5380-404e-83fe-ccf1c970e806" />
 
 ---
 
- ⚠️ Weather Alerts
-
-
+# ⚠️ Weather Alerts
 
 The system generates alerts for:
 
-high temperature
-
-rain conditions
-
-high humidity
-
-severe weather patterns
-
-
+- High temperature
+- Rain conditions
+- High humidity
+- Severe weather conditions
 
 ---
 
-
-
- 🧠 Learning Outcomes
-
-
+# 🧠 Learning Outcomes
 
 Through this project, I learned:
 
- API integration
-
- JSON parsing
-
- data analysis using Pandas
-
- dashboard development
-
- interactive visualization
-
- alert logic implementation
-
- GitHub project management
-
-
+- API integration
+- JSON parsing
+- Data analysis using Pandas
+- Dashboard development with Streamlit
+- Interactive visualization using Plotly
+- Alert generation logic
+- GitHub project management
 
 ---
 
-
-
- 🚀 Industry Relevance
-
-
+# 🚀 Industry Relevance
 
 This project demonstrates:
 
- real-time API integration
-
- automation workflows
-
- data analytics
-
- dashboard development
-
- visualization skills
-
-
+- Real-time API integration
+- Data analytics
+- Automation workflows
+- Dashboard development
+- Visualization skills
 
 Applicable domains:
 
- weather analytics
-
- travel
-
- logistics
-
- environmental monitoring
-
- smart city systems
-
-
+- Weather analytics
+- Environmental monitoring
+- Travel and logistics
+- Smart city systems
 
 ---
 
+# 🔥 Future Enhancements
 
-
- 🔥 Future Enhancements
-
-
-
- AQI integration
-
- weather maps
-
- email alerts
-
-SMS notifications
-
-multi-city comparison
-
- ML-based prediction
-
-
+- AQI integration
+- Weather maps
+- Email alerts
+- SMS notifications
+- Multi-city comparison
+- ML-based prediction
 
 ---
 
-
-
-👨‍💻 Author
-
-
+# 👨‍💻 Author
 
 Dinesh Ponnam
 
+---
 
-
-----
-
-
-
-⭐ GitHub
-
-
+# ⭐ GitHub
 
 If you found this project useful, consider starring the repository.
-
