@@ -141,13 +141,15 @@ The dashboard provides:
 
 ## Dashboard
 
-![Dashboard](images/dashboard.png)
+<img width="1869" height="442" alt="dashboard" src="https://github.com/user-attachments/assets/9c797af6-b2a3-462d-bef3-a58c53c70990" />
+
 
 ---
 
 ## Temperature Forecast Trend
 
-<img width="1000" height="500" alt="temperature_trend" src="https://github.com/user-attachments/assets/956372bb-628c-4aad-b87e-479b16237e40" />
+<img width="1833" height="513" alt="temperature_forecast_trend" src="https://github.com/user-attachments/assets/bc405ec0-79fc-4bb9-8fe1-4013b2a9ddc7" />
+
 
 
 
@@ -155,7 +157,11 @@ The dashboard provides:
 
 ## Humidity Forecast Trend
 
-<img width="1000" height="500" alt="humidity_trend" src="https://github.com/user-attachments/assets/154facc7-9cbd-4aaa-94b9-0a4e3ee20a16" />
+<img width="1809" height="509" alt="humidity_forecast_trend" src="https://github.com/user-attachments/assets/56ebdd16-8b05-4f00-803c-b01390f187c4" />
+
+## Weather Contribution Distribution
+
+<img width="1779" height="467" alt="weather_contribution_distribution" src="https://github.com/user-attachments/assets/f5b86c63-ccf6-4102-b986-0e35f15767f3" />
 
 
 ---
